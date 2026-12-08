@@ -1,0 +1,11 @@
+Android TV launcher support (needs "Use Gradle Build" = ON; first run Project > Install Android Build Template).
+Edit android/build/AndroidManifest.xml:
+
+1) Next to the other <uses-feature> lines add:
+   <uses-feature android:name="android.software.leanback" android:required="false" />
+   <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+
+2) Inside the main <activity> <intent-filter> that has MAIN / LAUNCHER, add one more line:
+   <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+
+3) Optional TV banner: add android:banner="@mipmap/icon" to the <application> tag.

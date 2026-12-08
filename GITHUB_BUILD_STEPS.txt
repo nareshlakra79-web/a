@@ -1,0 +1,11 @@
+GitHub par bina kuch install kiye .exe aur .apk banane ke steps:
+1. github.com par free account banaiye -> New repository (naam: nkl-pacman) -> Create.
+2. "uploading an existing file" par click karke is project ke SAARE files/folders upload kijiye
+   (.github folder samet; hidden folder na dikhe to zip extract karke poora folder drag-drop kijiye).
+3. Upar "Actions" tab kholiye -> "Build NKL PAC-MAN ARCADE" -> Run workflow (ya upload ke baad apne aap chalega).
+4. 5-10 minute baad run khulega -> neeche "Artifacts" mein:
+   NKL_PacMan_Windows_EXE  (zip ke andar NKL_PacMan_Arcade.exe)
+   NKL_PacMan_AndroidTV_APK (zip ke andar NKL_PacMan_Arcade.apk)
+5. Download karke chalaiye / TV par install kijiye.
+Note: APK debug-signed hai (sideload ke liye theek). Ye workflow maine test nahi kiya.
+Agar kisi step par red error aaye to log ka text mujhe bhej dijiye.
